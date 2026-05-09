@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Image Gallery</h2>
+
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+</div>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/101/300" class="nature" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/102/300" class="city" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/103/300" class="nature" onclick="openLightbox(this)">
+</div>
+
+<div id="lightbox">
+    <span onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+</div>
+
+<!-- JS LINK -->
+<script src="script.js"></script>
+
+</body>
+</html>
